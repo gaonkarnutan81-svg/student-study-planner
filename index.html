@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Study Planner & Reminder App</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #74ebd5, #9face6);
+      color: #333;
+    }
+
+    header {
+      background-color: #4b6cb7;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+      padding: 30px;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 18px;
+      margin-bottom: 25px;
+      color: #4b6cb7;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #f6f8ff;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      background-color: #e7edff;
+    }
+
+    .card h3 {
+      margin: 10px 0;
+      color: #333;
+    }
+
+    .card p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .progress-bar {
+      background-color: #ddd;
+      border-radius: 20px;
+      height: 12px;
+      margin-top: 10px;
+    }
+
+    .progress {
+      background-color: #4b6cb7;
+      height: 12px;
+      border-radius: 20px;
+      width: 65%;
+    }
+
+    .motivation {
+      background-color: #fff9c4;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 25px 0;
+      text-align: center;
+      font-weight: 500;
+      color: #333;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .btn {
+      background-color: #4b6cb7;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      padding: 12px 25px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #5f82ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Student Study Planner & Reminder App</header>
+
+  <div class="container">
+    <div class="subtitle">Plan, track, and achieve your study goals easily!</div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>⏰ Active Reminders</h3>
+        <p>3 tasks scheduled today</p>
+      </div>
+
+      <div class="card">
+        <h3>📅 Today’s Timetable</h3>
+        <p>Python, DSA, DBMS</p>
+      </div>
+
+      <div class="card">
+        <h3>🧠 Study Goals</h3>
+        <p>2 of 5 completed</p>
+      </div>
+
+      <div class="card">
+        <h3>📊 Weekly Study Target</h3>
+        <div class="progress-bar">
+          <div class="progress"></div>
+        </div>
+        <p>65% done this week</p>
+      </div>
+    </div>
+
+    <div class="motivation">💡 Small steps every day lead to big success</div>
+
+    <div class="buttons">
+      <button class="btn">➕ Add New Reminder</button>
+      <button class="btn">📆 Create Schedule</button>
+      <button class="btn">🔔 Notification Settings</button>
+    </div>
+  </div>
+
+  <footer>© 2025 Student Study Planner | Designed for SE Practical – YBIT College</footer>
+</body>
+</html>
